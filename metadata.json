@@ -1,0 +1,6 @@
+{
+  "name": "Formwork — UI Designer Toolkit",
+  "description": "All-in-one workspace for color systems, button design, typography scales, interactive UI components, layout grids, gradients, icons, design tokens, and production CSS/React code export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
